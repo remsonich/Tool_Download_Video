@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+build/
+dist/
+*.manifest
+*.spec
+
+# VS Code
+.vscode/
+
+# Virtual Environment
+venv/
+env/
+
+# Environment Variables
+.env
